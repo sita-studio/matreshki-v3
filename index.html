@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow" data-publish>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Матрёшки – студия красоты в Некрасовке, запись на этой неделе</title>
+<meta name="description" content="Студия красоты «Матрёшки» в Москве, Некрасовка: лазерная эпиляция, косметология, маникюр, педикюр, массаж. Цены как в прайсе, онлайн-запись на ближайшие дни.">
+<meta name="theme-color" content="#f4ede2">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Матрёшки – студия красоты в Некрасовке">
+<meta property="og:description" content="Лазерная эпиляция, косметология, маникюр, педикюр, массаж. Цены как в прайсе, запись онлайн на этой неделе.">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:locale" content="ru_RU">
+<link rel="preload" href="assets/fonts/prata-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/onest-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/logo.webp">
+<style>
+  /* ---------- шрифты: локальные файлы, cyrillic + latin ---------- */
+  @font-face { font-family:"Prata"; font-style:normal; font-weight:400; font-display:swap;
+    src:url("assets/fonts/prata-400-cyrillic.woff2") format("woff2");
+    unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family:"Prata"; font-style:normal; font-weight:400; font-display:swap;
+    src:url("assets/fonts/prata-400-latin.woff2") format("woff2");
+    unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family:"Onest"; font-style:normal; font-weight:400; font-display:swap;
+    src:url("assets/fonts/onest-400-cyrillic.woff2") format("woff2");
+    unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family:"Onest"; font-style:normal; font-weight:400; font-display:swap;
+    src:url("assets/fonts/onest-400-latin.woff2") format("woff2");
+    unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family:"Onest"; font-style:normal; font-weight:500; font-display:swap;
+    src:url("assets/fonts/onest-500-cyrillic.woff2") format("woff2");
+    unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family:"Onest"; font-style:normal; font-weight:500; font-display:swap;
+    src:url("assets/fonts/onest-500-latin.woff2") format("woff2");
+    unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family:"Onest"; font-style:normal; font-weight:600; font-display:swap;
+    src:url("assets/fonts/onest-600-cyrillic.woff2") format("woff2");
+    unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family:"Onest"; font-style:normal; font-weight:600; font-display:swap;
+    src:url("assets/fonts/onest-600-latin.woff2") format("woff2");
+    unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+  /* ---------- палитра: взята из логотипа и самой студии ---------- */
+  :root{
+    --paper:#f4ede2;          /* пергамент: фон страницы */
+    --paper-2:#fbf6ec;        /* светлее: вложенные плоскости */
+    --paper-3:#ece1d0;        /* темнее: полосы и подложки фото */
+    --pine:#143f38;           /* хвоя с платка матрёшки: текст, кнопки */
+    --pine-deep:#0d2e29;      /* ночная хвоя: финальный блок */
+    --pine-soft:#475e56;      /* вторичный текст на бумаге */
+    --lacquer:#a3252b;        /* лак с сарафана: цены, печать, метки */
+    --gold:#b3894a;           /* золото листьев: только линии */
+    --gold-light:#d9bd85;
+    --hair:rgb(20 63 56 / .16);
+    --hair-strong:rgb(20 63 56 / .28);
+    --display:"Prata","Georgia",serif;
+    --text:"Onest","Segoe UI",system-ui,sans-serif;
+    --gutter:clamp(20px,4vw,64px);
+    --wrap:1240px;
+    --ease:cubic-bezier(.22,.61,.24,1);
+  }
+
+  *,*::before,*::after{box-sizing:border-box}
+  html{background:var(--paper);-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--paper);color:var(--pine);font:400 1.0625rem/1.62 var(--text);
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  img{max-width:100%;display:block}
+  h1,h2,h3,p,ul,figure,blockquote{margin:0}
+  ul{padding:0;list-style:none}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--lacquer);outline-offset:3px}
+  ::selection{background:rgb(163 37 43 / .16)}
+
+  .wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gutter)}
+  .display{font-family:var(--display);font-weight:400;line-height:1.07;letter-spacing:-0.005em}
+  .h2{font-size:clamp(1.9rem,1.25rem + 2.2vw,3.05rem)}
+  .lead{font-size:clamp(1.05rem,1rem + .18vw,1.15rem);color:var(--pine-soft);max-width:46ch;text-wrap:pretty}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--pine);color:var(--paper-2);padding:.7em 1.1em;z-index:99}
+  .skip:focus{left:8px;top:8px}
+
+  /* метка главы: короткая лаковая черта над заголовком */
+  .mark{display:block;width:44px;height:2px;background:var(--lacquer);margin-bottom:1.4rem}
+
+  /* кнопки: сплошная хвоя на светлом, пергамент на тёмном */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;
+    padding:.92em 1.7em;border-radius:2px;border:1px solid var(--pine);background:var(--pine);color:var(--paper-2);
+    font:500 .97rem/1.1 var(--text);letter-spacing:.005em;text-decoration:none;cursor:pointer;
+    transition:background .22s var(--ease),color .22s var(--ease),border-color .22s var(--ease)}
+  .btn:hover{background:var(--pine-deep);border-color:var(--pine-deep)}
+  .btn--ghost{background:transparent;color:var(--pine)}
+  .btn--ghost:hover{background:rgb(20 63 56 / .06);border-color:var(--pine-soft);color:var(--pine)}
+  .btn--light{background:var(--paper-2);border-color:var(--paper-2);color:var(--pine)}
+  .btn--light:hover{background:#fff;border-color:#fff;color:var(--pine-deep)}
+  .btn--outline{background:transparent;border-color:rgb(244 237 226 / .5);color:var(--paper-2)}
+  .btn--outline:hover{background:rgb(244 237 226 / .1);border-color:var(--paper-2)}
+
+  /* водяной знак: логотип-матрёшка за содержимым */
+  .wm{position:absolute;z-index:0;pointer-events:none;aspect-ratio:1;
+    background:url("assets/logo-ink.webp") center/contain no-repeat}
+  .wm--dark{background-image:url("assets/logo-ink.webp");mix-blend-mode:screen}
+
+  /* ---------- шапка ---------- */
+  .bar{position:sticky;top:0;z-index:30;background:rgb(244 237 226 / .9);
+    -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid transparent;
+    transition:border-color .25s var(--ease),box-shadow .25s var(--ease)}
+  .bar.is-scrolled{border-bottom-color:var(--hair);box-shadow:0 10px 30px rgb(20 63 56 / .05)}
+  .bar__in{display:flex;align-items:center;gap:clamp(16px,3vw,40px);min-height:76px;
+    width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gutter)}
+  .bar__mark{display:inline-flex;align-items:center;gap:.6em;text-decoration:none;flex:none}
+  .bar__mark img{width:38px;height:38px;mix-blend-mode:multiply}
+  .bar__mark span{font-family:var(--display);font-size:1.22rem;letter-spacing:.01em;white-space:nowrap}
+  .bar__nav{display:flex;gap:clamp(14px,2vw,30px);margin-left:auto;font-size:.93rem}
+  .bar__nav a{position:relative;text-decoration:none;color:var(--pine-soft);padding-block:4px;white-space:nowrap}
+  .bar__nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--lacquer);
+    transition:right .28s var(--ease)}
+  .bar__nav a:hover{color:var(--pine)}
+  .bar__nav a:hover::after{right:0}
+  .bar .btn{margin-left:8px;flex:none}
+
+  /* ---------- акт 1: первый экран ---------- */
+  .hero{position:relative;overflow:clip;padding-block:clamp(40px,6vw,84px) clamp(48px,7vw,96px)}
+  .hero .wm{width:min(78vmin,700px);left:40%;top:73%;transform:translate(-50%,-50%);opacity:.105}
+  .hero__grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);
+    gap:clamp(32px,5vw,72px);align-items:center}
+  .hero__kicker{display:inline-flex;align-items:center;gap:.7em;font-size:.9rem;letter-spacing:.02em;
+    color:var(--lacquer);margin-bottom:clamp(20px,2.6vw,30px)}
+  .hero__kicker::before{content:"";width:26px;height:1px;background:var(--gold)}
+  .hero h1{font-size:clamp(2.5rem,1.25rem + 4vw,4.3rem)}
+  .h1__where{display:block;font-size:.44em;line-height:1.3;color:var(--pine-soft);margin-bottom:.18em}
+  .h1__what{display:block}
+  .hero__lead{margin-top:clamp(22px,2.4vw,30px)}
+  .hero__acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:clamp(26px,3vw,38px)}
+  .hero__small{margin-top:18px;font-size:.86rem;color:var(--pine-soft);display:flex;flex-wrap:wrap;gap:.4em 1.2em}
+  .hero__small span{display:inline-flex;align-items:center;gap:.5em}
+  .hero__small span::before{content:"";width:4px;height:4px;background:var(--gold);transform:rotate(45deg)}
+
+  .hero__media{position:relative;justify-self:end;width:100%;max-width:520px}
+  .arch{position:relative;overflow:hidden;border-radius:999px 999px 14px 14px;background:var(--paper-3)}
+  .arch img{width:100%;height:100%;object-fit:cover}
+  .arch::after{content:"";position:absolute;inset:11px;border-radius:inherit;border:1px solid rgb(217 189 133 / .5);pointer-events:none}
+  .hero__media .arch{aspect-ratio:4/5;box-shadow:0 26px 60px rgb(20 63 56 / .14)}
+  .seal{position:absolute;z-index:2;left:-26px;top:28px;width:112px;height:112px;border-radius:50%;
+    background:var(--lacquer);color:#fdf3ea;display:grid;place-content:center;justify-items:center;gap:2px;
+    text-align:center;box-shadow:0 14px 34px rgb(120 26 24 / .28)}
+  .seal::after{content:"";position:absolute;inset:7px;border-radius:50%;border:1px solid rgb(217 189 133 / .55)}
+  .seal b{font-family:var(--display);font-size:2rem;line-height:1}
+  .seal span{font-size:.63rem;letter-spacing:.05em;line-height:1.25;opacity:.95}
+
+  /* ---------- акт 2: обещания на хвое ---------- */
+  .promises{position:relative;overflow:clip;background:var(--pine);color:#efe7d8;
+    padding-block:clamp(56px,7vw,96px)}
+  .promises .wm{width:min(80vmin,600px);left:-13%;bottom:-36%;opacity:.1}
+  .promises__grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);
+    gap:clamp(30px,4vw,64px)}
+  .promises h2{color:#f6efe2}
+  .promises .mark{background:var(--gold-light)}
+  .promises__note{margin-top:20px;font-size:.95rem;color:#c2cfc4;max-width:30ch}
+  .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,3.4vw,56px)}
+  .facts li{padding:22px 0;border-top:1px solid rgb(239 231 216 / .22)}
+  .facts b{display:block;font-family:var(--display);font-weight:400;font-size:1.24rem;line-height:1.25;
+    color:#f6efe2;margin-bottom:.35em}
+  .facts p{color:#c2cfc4;font-size:.95rem;text-wrap:pretty}
+
+  /* ---------- акт 3: услуги и цены ---------- */
+  .services{position:relative;overflow:clip;padding-block:clamp(64px,8vw,120px)}
+  .services .wm{width:min(80vmin,660px);right:-24%;top:-8%;opacity:.06}
+  .services__grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);
+    gap:clamp(32px,5vw,80px);align-items:start}
+  .services__aside{position:sticky;top:104px}
+  .services__aside .lead{margin-top:20px}
+  .services__aside .btn{margin-top:26px}
+  .services__aside a.plain{display:inline-block;margin-top:16px;font-size:.92rem;color:var(--pine-soft);
+    text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+  .services__aside a.plain:hover{color:var(--lacquer)}
+
+  /* комплексы: две собранные услуги вместо трёх отдельных */
+  .packs{margin-bottom:clamp(18px,2.4vw,28px)}
+  .packs__label{display:flex;align-items:center;gap:.65em;font-family:var(--display);font-size:1.02rem;
+    line-height:1.3;color:var(--pine);margin-bottom:6px}
+  .packs__label::before{content:"";width:6px;height:6px;background:var(--lacquer);transform:rotate(45deg);flex:none}
+  .packs li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 18px;align-items:baseline;
+    padding:14px 0;border-top:1px solid var(--hair)}
+  .packs li:last-child{border-bottom:1px solid var(--hair)}
+  .packs li > span{font-size:.98rem}
+  .packs em{display:block;font-style:normal;font-size:.82rem;color:var(--pine-soft);margin-top:2px}
+  .packs b{display:grid;justify-items:end;gap:2px;font-family:var(--display);font-weight:400;
+    font-size:1.12rem;line-height:1.2;color:var(--lacquer);white-space:nowrap}
+  .packs b small{font-family:var(--text);font-size:.76rem;line-height:1.2;color:var(--pine-soft);white-space:nowrap}
+
+  .svc{border-bottom:1px solid var(--hair)}
+  .svc summary{display:grid;grid-template-columns:minmax(0,1fr) auto 26px;align-items:center;
+    gap:clamp(10px,2vw,24px);padding:20px 0;border-top:1px solid var(--hair);cursor:pointer;
+    list-style:none;transition:color .2s var(--ease)}
+  .svc summary::-webkit-details-marker{display:none}
+  .svc summary:hover .svc__name{color:var(--lacquer)}
+  .svc__name{font-family:var(--display);font-size:clamp(1.15rem,1rem + .5vw,1.4rem);line-height:1.25;
+    transition:color .2s var(--ease)}
+  .svc__from{font-size:.9rem;font-weight:500;color:var(--lacquer);white-space:nowrap;font-variant-numeric:tabular-nums}
+  .svc__plus{position:relative;width:26px;height:26px;border:1px solid var(--hair-strong);border-radius:50%;
+    transition:transform .3s var(--ease),border-color .2s}
+  .svc__plus::before,.svc__plus::after{content:"";position:absolute;left:50%;top:50%;background:var(--pine);
+    transform:translate(-50%,-50%)}
+  .svc__plus::before{width:10px;height:1px}
+  .svc__plus::after{width:1px;height:10px;transition:opacity .2s}
+  .svc[open] .svc__plus{transform:rotate(180deg)}
+  .svc[open] .svc__plus::after{opacity:0}
+  .svc__body{padding:2px 0 24px}
+  .rows li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px;align-items:baseline;
+    padding:11px 0;border-bottom:1px dashed rgb(20 63 56 / .16)}
+  .rows li:last-child{border-bottom:0}
+  .rows b{font-weight:400;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--pine)}
+  .rows em{display:block;font-style:normal;font-size:.82rem;color:var(--pine-soft);margin-top:1px}
+  @media (prefers-reduced-motion:no-preference){
+    .svc[open] .svc__body{animation:reveal .32s var(--ease)}
+    @keyframes reveal{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+  }
+
+  /* ---------- акт 4: студия ---------- */
+  .space{position:relative;overflow:clip;padding-block:clamp(56px,7vw,104px);
+    background:linear-gradient(180deg,var(--paper) 0%,var(--paper-2) 40%,var(--paper) 100%)}
+  .space__head{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);
+    align-items:end;margin-bottom:clamp(28px,3.4vw,46px)}
+  .space__head .lead{justify-self:end}
+  .pano{border-radius:2px;overflow:hidden;position:relative;aspect-ratio:21/9;cursor:zoom-in;background:var(--paper-3)}
+  .pano img{width:100%;height:100%;object-fit:cover;object-position:50% 58%}
+  .space__row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.2vw,32px);
+    margin-top:clamp(16px,2.2vw,32px)}
+  .archcard{cursor:zoom-in}
+  .archcard .arch{aspect-ratio:4/5}
+  .archcard figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;
+    margin-top:14px;font-size:.88rem;color:var(--pine-soft)}
+  .archcard figcaption b{font-weight:500;color:var(--pine)}
+
+  /* ---------- акт 5: мастер ---------- */
+  .master{position:relative;overflow:clip;padding-block:clamp(56px,7vw,104px)}
+  .master .wm{width:min(70vmin,580px);right:-18%;top:48%;transform:translateY(-50%);opacity:.06}
+  .master__grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);
+    gap:clamp(32px,5vw,80px);align-items:center}
+  .master__media{position:relative;max-width:460px}
+  .master__media .arch{aspect-ratio:4/5}
+  .master__media .arch img{object-position:50% 38%}
+  .master__cap{position:absolute;left:0;right:0;bottom:-1px;padding:26px 24px 20px;
+    background:linear-gradient(to top,rgb(13 46 41 / .88),rgb(13 46 41 / 0));color:#f6efe2}
+  .master__cap b{display:block;font-family:var(--display);font-weight:400;font-size:1.2rem}
+  .master__cap span{font-size:.85rem;color:#cfdbd1}
+  .master__copy .h2{margin-bottom:clamp(20px,2.4vw,28px)}
+  .master__copy .lead{margin-bottom:clamp(24px,3vw,32px)}
+  .quote{margin:0 0 clamp(26px,3vw,34px);padding-left:20px;border-left:2px solid var(--gold)}
+  .quote p{font-family:var(--display);font-size:clamp(1.12rem,1rem + .55vw,1.42rem);line-height:1.42;color:var(--pine)}
+  .quote cite{display:block;margin-top:10px;font-style:normal;font-size:.86rem;color:var(--pine-soft)}
+  .team{border-top:1px solid var(--hair);padding-top:20px;font-size:.95rem;color:var(--pine-soft)}
+
+  /* ---------- акт 6: отзывы ---------- */
+  .reviews{position:relative;overflow:clip;padding-block:clamp(56px,7vw,104px);
+    border-top:1px solid var(--hair)}
+  .reviews__head{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) auto;
+    gap:clamp(20px,3vw,48px);align-items:end;margin-bottom:clamp(28px,3.4vw,46px)}
+  .rating{display:grid;grid-template-columns:auto auto;gap:2px 16px;align-items:center;justify-self:end}
+  .rating__num{grid-row:1 / span 2;font-family:var(--display);font-size:2.6rem;line-height:1}
+  .stars{--size:14px;display:inline-block;width:calc(var(--size) * 5);height:var(--size);
+    background:linear-gradient(90deg,var(--lacquer) calc(var(--r,5) / 5 * 100%),rgb(20 63 56 / .2) 0);
+    -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0/var(--size) var(--size) repeat-x;
+    mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0/var(--size) var(--size) repeat-x}
+  .rating__meta{font-size:.86rem;color:var(--pine-soft)}
+  .rating__meta a{color:var(--pine);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+  .reviews__list{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .9fr .9fr;
+    gap:clamp(22px,3vw,44px);align-items:start}
+  .rev{padding-top:22px;border-top:1px solid var(--hair)}
+  .rev--big p{font-family:var(--display);font-size:clamp(1.1rem,1rem + .5vw,1.35rem);line-height:1.45}
+  .rev p{text-wrap:pretty;font-size:.97rem;color:var(--pine)}
+  .rev--big p{color:var(--pine)}
+  .rev footer{margin-top:16px;font-size:.86rem;color:var(--pine-soft);display:flex;flex-wrap:wrap;gap:.4em .8em;align-items:center}
+  .rev footer b{color:var(--pine);font-weight:600}
+
+  /* ---------- акт 7: запись ---------- */
+  .final{position:relative;overflow:clip;background:var(--pine-deep);color:#efe7d8;
+    padding-block:clamp(56px,7vw,104px) 0}
+  .final .wm{width:min(100vmin,820px);left:50%;top:40%;transform:translate(-50%,-50%);opacity:.13}
+  .final__grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+    gap:clamp(32px,5vw,72px);align-items:start}
+  .final h2{color:#f6efe2;font-size:clamp(2rem,1.3rem + 2.4vw,3.2rem);max-width:14ch}
+  .final .lead{color:#c2cfc4;margin-top:22px}
+  .final__acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(26px,3vw,36px)}
+  .final__note{display:flex;align-items:flex-start;gap:.7em;margin-top:22px;font-size:.9rem;color:#c2cfc4;max-width:34ch}
+  .final__note::before{content:"";width:5px;height:5px;margin-top:.58em;background:var(--gold-light);transform:rotate(45deg);flex:none}
+  .final__info{display:grid;gap:6px;font-size:.95rem;color:#c2cfc4;border-left:1px solid rgb(239 231 216 / .2);
+    padding-left:clamp(20px,3vw,36px)}
+  .final__tel{font-family:var(--display);font-size:clamp(1.5rem,1.2rem + 1.1vw,2rem);line-height:1.1;
+    color:#f6efe2;text-decoration:none;padding-block:.12em;margin-bottom:10px}
+  .final__tel:hover{color:var(--gold-light)}
+  .final__info b{color:#f6efe2;font-weight:500}
+  .final__info a:not(.final__tel){color:#e9dfcd;text-decoration:underline;text-decoration-color:rgb(217 189 133 / .5);
+    text-underline-offset:4px;padding-block:.1em}
+  .final__info a:not(.final__tel):hover{color:var(--gold-light)}
+  .foot{position:relative;z-index:1;margin-top:clamp(48px,6vw,84px);border-top:1px solid rgb(239 231 216 / .2);
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px;padding-block:26px;
+    font-size:.82rem;color:#9fb0a6}
+
+  /* ---------- лайтбокс ---------- */
+  .zoom{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100svh;
+    inset:0;color:var(--paper-2)}
+  .zoom[open]{display:grid;place-items:center}
+  .zoom::backdrop{background:rgb(13 46 41 / .82)}
+  .zoom img{max-width:min(92vw,52rem);max-height:84svh;width:auto;height:auto;border-radius:2px}
+  .zoom__x{position:fixed;top:max(18px,env(safe-area-inset-top));right:18px;width:44px;height:44px;
+    border-radius:50%;border:1px solid rgb(244 237 226 / .4);background:transparent;color:var(--paper-2);
+    font-size:1.3rem;line-height:1;cursor:pointer}
+  .zoom__x:hover{background:rgb(244 237 226 / .12)}
+
+  /* ---------- планшет и телефон ---------- */
+  @media (max-width:1080px){
+    .bar__nav{display:none}
+    .bar .btn{margin-left:auto}
+  }
+  @media (max-width:900px){
+    .hero__grid{grid-template-columns:1fr;gap:clamp(28px,6vw,40px)}
+    .hero__media{justify-self:start;max-width:440px;order:2}
+  .hero .wm{left:74%;top:34%;opacity:.075;width:min(96vw,440px)}
+    .promises__grid{grid-template-columns:1fr}
+    .facts{gap:0 24px}
+    .services__grid{grid-template-columns:1fr}
+    .services__aside{position:static}
+    .space__head{grid-template-columns:1fr;align-items:start}
+    .space__head .lead{justify-self:start}
+    .space__row{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .space__row .archcard:last-child{grid-column:1 / -1;max-width:340px}
+    .master__grid{grid-template-columns:1fr}
+    .master__media{order:2;max-width:380px}
+    .reviews__list{grid-template-columns:1fr;gap:8px}
+    .rev{padding:22px 0;border-top:1px solid var(--hair)}
+    .reviews__head{grid-template-columns:1fr;align-items:start}
+    .rating{justify-self:start;margin-top:6px}
+    .final__grid{grid-template-columns:1fr}
+    .final__info{border-left:0;padding-left:0;border-top:1px solid rgb(239 231 216 / .2);padding-top:24px}
+  }
+  @media (max-width:640px){
+    body{font-size:1rem}
+    .bar__mark span{font-size:1.06rem}
+    .bar__in{min-height:64px;gap:12px}
+    .bar__mark img{width:32px;height:32px}
+    .bar .btn{padding:.72em 1.05em;font-size:.9rem}
+    .hero{padding-top:26px}
+    .hero__small .only-wide{display:none}
+    .hero h1{font-size:clamp(2.15rem,1.1rem + 6vw,2.9rem)}
+    .h1__where{font-size:.46em}
+    .seal{width:92px;height:92px;left:auto;right:-8px;top:14px}
+    .seal b{font-size:1.6rem}
+    .seal span{font-size:.57rem}
+    .hero__acts .btn{flex:1 1 auto}
+    .facts{grid-template-columns:1fr}
+    .facts li:first-child{border-top:1px solid rgb(239 231 216 / .22)}
+    .space__row{grid-template-columns:1fr;gap:22px}
+    .space__row .archcard:last-child{max-width:none}
+    .archcard .arch{aspect-ratio:5/4;border-radius:999px 999px 12px 12px}
+    .pano{aspect-ratio:4/3}
+    .svc summary{grid-template-columns:minmax(0,1fr) auto 22px;padding:16px 0}
+    .svc__plus{width:22px;height:22px}
+    .final__acts .btn{flex:1 1 auto}
+    .foot{font-size:.78rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{animation-duration:.001ms !important;transition-duration:.001ms !important}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    html{scroll-behavior:smooth}
+    .hero__kicker,.hero h1 .h1__where,.hero h1 .h1__what,.hero__lead,.hero__acts,.hero__small{
+      animation:rise .7s var(--ease) both}
+    .hero h1 .h1__where{animation-delay:.04s}
+    .hero h1 .h1__what{animation-delay:.1s}
+    .hero__lead{animation-delay:.18s}
+    .hero__acts{animation-delay:.26s}
+    .hero__small{animation-delay:.32s}
+    .hero__media{animation:arch-in 1s var(--ease) both .12s}
+    .seal{animation:seal-in .8s var(--ease) both .5s}
+    @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    @keyframes arch-in{from{opacity:0;transform:translateY(20px) scale(.985)}to{opacity:1;transform:none}}
+    @keyframes seal-in{from{opacity:0;transform:scale(.8) rotate(-12deg)}to{opacity:1;transform:none}}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#uslugi">Перейти к ценам</a>
+
+<header class="bar" id="bar">
+  <div class="bar__in">
+    <a class="bar__mark" href="#top">
+      <img src="assets/logo.webp" alt="" width="38" height="38">
+      <span>Матрёшки</span>
+    </a>
+    <nav class="bar__nav" aria-label="Разделы страницы">
+      <a href="#uslugi">Услуги и цены</a>
+      <a href="#studio">Студия</a>
+      <a href="#master">Мастер</a>
+      <a href="#otzyvy">Отзывы</a>
+    </nav>
+    <a class="btn" href="https://dikidi.ru/2208519" target="_blank" rel="noopener">Записаться</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===================== первый экран ===================== -->
+  <section class="hero">
+    <div class="wm" aria-hidden="true"></div>
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="hero__kicker">Студия красоты «Матрёшки», Некрасовка</p>
+        <h1 class="display">
+          <span class="h1__where">Красота в Некрасовке –</span>
+          <span class="h1__what">запись на этой неделе</span>
+        </h1>
+        <p class="lead hero__lead">Лазерная эпиляция, косметология, маникюр, педикюр, массаж, брови и ресницы. Цены в прайсе – те же, что в кабинете: выяснять стоимость у мастера не придётся.</p>
+        <div class="hero__acts">
+          <a class="btn" href="https://dikidi.ru/2208519" target="_blank" rel="noopener">Записаться</a>
+          <a class="btn btn--ghost" href="#uslugi">Цены и услуги</a>
+        </div>
+        <p class="hero__small">
+          <span class="only-wide">Онлайн-запись</span>
+          <span>Ежедневно 10:00–22:00</span>
+          <span>Лавриненко, 11/1</span>
+        </p>
+      </div>
+      <div class="hero__media">
+        <div class="arch">
+          <img src="assets/work3.webp" alt="Зал маникюра в студии «Матрёшки»: зелёные стены, золотые лампы, кресло-яйцо у окна" width="900" height="900" fetchpriority="high">
+        </div>
+        <div class="seal" aria-label="Рейтинг 5,0 из 5 по 28 отзывам на Дикиди">
+          <b>5,0</b>
+          <span>28 отзывов<br>на Дикиди</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== обещания ===================== -->
+  <section class="promises">
+    <div class="wm wm--dark" aria-hidden="true"></div>
+    <div class="wrap promises__grid">
+      <div>
+        <span class="mark" aria-hidden="true"></span>
+        <h2 class="display h2">Без сюрпризов</h2>
+        <p class="promises__note">Четыре вещи, которые чаще всего спрашивают до записи.</p>
+      </div>
+      <ul class="facts">
+        <li>
+          <b>Цена известна заранее</b>
+          <p>В прайсе ниже – цена и время каждой услуги. Полный список и свободные окна мастеров – в карточке на Дикиди.</p>
+        </li>
+        <li>
+          <b>Запись на этой неделе</b>
+          <p>Онлайн-запись показывает ближайшие дни, а не «окошко через две недели».</p>
+        </li>
+        <li>
+          <b>Чисто, без спешки</b>
+          <p>В отзывах повторяют одно и то же: в кабинете чисто, всё быстро, лишнего не навязывают.</p>
+        </li>
+        <li>
+          <b>5,0 на Дикиди</b>
+          <p>28 оценок за полтора года работы – все максимальные. Отзывы и ссылка на карточку в конце страницы.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== услуги и цены ===================== -->
+  <section class="services" id="uslugi">
+    <div class="wm" aria-hidden="true"></div>
+    <div class="wrap services__grid">
+      <div class="services__aside">
+        <span class="mark" aria-hidden="true"></span>
+        <h2 class="display h2">Цены названы<br>до записи</h2>
+        <p class="lead">Шесть направлений, цены и время – как в карточке студии на Дикиди. Раскройте нужное, чтобы посчитать визит.</p>
+        <a class="btn" href="https://dikidi.ru/2208519" target="_blank" rel="noopener">Записаться</a><br>
+        <a class="plain" href="https://dikidi.ru/2208519" target="_blank" rel="noopener">Полный прайс в карточке на Дикиди</a>
+      </div>
+
+      <div class="svc-list">
+        <div class="packs">
+          <p class="packs__label">Комплексы за один визит</p>
+          <ul>
+            <li>
+              <span>Подмышки, голень, глубокое бикини<em>50 минут</em></span>
+              <b>4 000 ₽<small>по отдельности 4 700 ₽</small></b>
+            </li>
+            <li>
+              <span>Подмышки, ноги полностью, глубокое бикини<em>1 час</em></span>
+              <b>4 500 ₽<small>по отдельности 5 200 ₽</small></b>
+            </li>
+          </ul>
+        </div>
+
+        <details class="svc" open>
+          <summary>
+            <span class="svc__name">Лазерная эпиляция</span>
+            <span class="svc__from">от 500 ₽</span>
+            <span class="svc__plus" aria-hidden="true"></span>
+          </summary>
+          <div class="svc__body">
+            <ul class="rows">
+              <li><span>Верхняя губа<em>10 минут</em></span><b>500 ₽</b></li>
+              <li><span>Подмышки<em>15 минут</em></span><b>1 200 ₽</b></li>
+              <li><span>Бикини классика<em>15 минут</em></span><b>1 500 ₽</b></li>
+              <li><span>Бикини глубокое<em>20 минут</em></span><b>2 000 ₽</b></li>
+              <li><span>Голень или бедро<em>20 минут</em></span><b>1 500 ₽</b></li>
+              <li><span>Ноги полностью<em>20 минут</em></span><b>2 000 ₽</b></li>
+              <li><span>Лицо полностью<em>25 минут</em></span><b>1 800 ₽</b></li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="svc">
+          <summary>
+            <span class="svc__name">Косметология</span>
+            <span class="svc__from">от 3 700 ₽</span>
+            <span class="svc__plus" aria-hidden="true"></span>
+          </summary>
+          <div class="svc__body">
+            <ul class="rows">
+              <li><span>Ультразвуковая чистка<em>1 час</em></span><b>3 700 ₽</b></li>
+              <li><span>Механическая чистка<em>2 часа</em></span><b>4 400 ₽</b></li>
+              <li><span>Комбинированная чистка<em>2 часа</em></span><b>4 600 ₽</b></li>
+              <li><span>Уход «Сила лотоса»<em>1 час</em></span><b>4 000 ₽</b></li>
+              <li><span>Карбоновый пилинг<em>1 час</em></span><b>4 000 ₽</b></li>
+              <li><span>Микронидлинг<em>1 час</em></span><b>5 500 ₽</b></li>
+              <li><span>Пилинг PRX-T33<em>1 час</em></span><b>5 900 ₽</b></li>
+              <li><span>«Жидкий лазер»: PRX-T33 и микронидлинг<em>1 час</em></span><b>7 500 ₽</b></li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="svc">
+          <summary>
+            <span class="svc__name">Маникюр</span>
+            <span class="svc__from">от 1 800 ₽</span>
+            <span class="svc__plus" aria-hidden="true"></span>
+          </summary>
+          <div class="svc__body">
+            <ul class="rows">
+              <li><span>Комбинированный, без покрытия<em>1 час</em></span><b>1 800 ₽</b></li>
+              <li><span>С покрытием гель-лак<em>2 часа</em></span><b>2 900 ₽</b></li>
+              <li><span>Снятие чужой работы и маникюр<em>1 час</em></span><b>2 000 ₽</b></li>
+              <li><span>Френч, втирка, дизайн</span><b>1 000 ₽</b></li>
+              <li><span>Ремонт ногтя<em>за ноготь</em></span><b>100 ₽</b></li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="svc">
+          <summary>
+            <span class="svc__name">Педикюр</span>
+            <span class="svc__from">от 2 500 ₽</span>
+            <span class="svc__plus" aria-hidden="true"></span>
+          </summary>
+          <div class="svc__body">
+            <ul class="rows">
+              <li><span>Smart, без покрытия<em>1 час</em></span><b>2 500 ₽</b></li>
+              <li><span>С покрытием<em>1 час</em></span><b>2 800 ₽</b></li>
+              <li><span>Комплекс с обработкой пяток<em>2 часа</em></span><b>3 300 ₽</b></li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="svc">
+          <summary>
+            <span class="svc__name">Массаж и тело</span>
+            <span class="svc__from">от 3 000 ₽</span>
+            <span class="svc__plus" aria-hidden="true"></span>
+          </summary>
+          <div class="svc__body">
+            <ul class="rows">
+              <li><span>Авторский массаж<em>30 минут</em></span><b>3 000 ₽</b></li>
+              <li><span>Авторский массаж<em>1 час</em></span><b>4 000 ₽</b></li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="svc">
+          <summary>
+            <span class="svc__name">Брови и ресницы</span>
+            <span class="svc__from">от 2 800 ₽</span>
+            <span class="svc__plus" aria-hidden="true"></span>
+          </summary>
+          <div class="svc__body">
+            <ul class="rows">
+              <li><span>Ламинирование ресниц</span><b>2 800 ₽</b></li>
+              <li><span>Долговременная укладка бровей</span><b>2 800 ₽</b></li>
+              <li><span>Наращивание ресниц, классика</span><b>3 400 ₽</b></li>
+              <li><span>Наращивание ресниц, объёмы</span><b>2 900–4 800 ₽</b></li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== студия ===================== -->
+  <section class="space" id="studio">
+    <div class="wrap">
+      <div class="space__head">
+        <div>
+          <span class="mark" aria-hidden="true"></span>
+          <h2 class="display h2">Зал, кабинет<br>и зона педикюра</h2>
+        </div>
+        <p class="lead">Студия в Некрасовке, на Лавриненко, 11/1: зал маникюра, кабинет косметологии и своя зона педикюра. Снимки сделаны здесь же – не рендеры и не стоковые фото. Нажмите на кадр, чтобы рассмотреть.</p>
+      </div>
+      <figure class="pano" data-full="assets/work3.webp" data-cap="Зал маникюра: зелёные стены, золотые лампы, кресло у окна">
+        <img src="assets/work3.webp" alt="Зал маникюра в студии: рабочие столы с золотыми лампами, кресло-яйцо у окна, полки с лаками" width="900" height="900" loading="lazy">
+      </figure>
+      <div class="space__row">
+        <figure class="archcard" data-full="assets/work4.webp" data-cap="Кабинет косметологии: лазерный аппарат, кушетка, зелёный бархат">
+          <div class="arch"><img src="assets/work4.webp" alt="Кабинет косметологии: кушетка, лазерный аппарат, зелёное бархатное кресло и зелёная стена" width="900" height="900" loading="lazy"></div>
+          <figcaption><b>Кабинет косметологии</b><span>лазер и чистки</span></figcaption>
+        </figure>
+        <figure class="archcard" data-full="assets/work5.webp" data-cap="Зона педикюра с матрёшкой на стене">
+          <div class="arch"><img src="assets/work5.webp" alt="Зона педикюра: кресло на подсвеченном подиуме, столик с инструментами, роспись матрёшки на стене" width="900" height="900" loading="lazy"></div>
+          <figcaption><b>Зона педикюра</b><span>Smart и комплекс</span></figcaption>
+        </figure>
+        <figure class="archcard" data-full="assets/work2.webp" data-cap="Маникюр: нюд, мягкий квадрат, покрытие гель-лак">
+          <div class="arch"><img src="assets/work2.webp" alt="Маникюр в нюдовом оттенке, мягкий квадрат, на фоне росписи с матрёшкой" width="900" height="1600" loading="lazy"></div>
+          <figcaption><b>Нюд, мягкий квадрат</b><span>2 часа, 2 900 ₽</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== мастер ===================== -->
+  <section class="master" id="master">
+    <div class="wm" aria-hidden="true"></div>
+    <div class="wrap master__grid">
+      <div class="master__media">
+        <div class="arch">
+          <img src="assets/master.webp" alt="Анастасия Соболева, косметолог-эстетист студии «Матрёшки»" width="900" height="900" loading="lazy">
+          <div class="master__cap">
+            <b>Соболева Анастасия</b>
+            <span>косметолог-эстетист · 17 отзывов, 5,0</span>
+          </div>
+        </div>
+      </div>
+      <div class="master__copy">
+        <span class="mark" aria-hidden="true"></span>
+        <h2 class="display h2">Косметолог, к которой возвращаются</h2>
+        <p class="lead">Анастасия живёт в Некрасовке – в том же районе, где студия. Ведёт лазерную эпиляцию, чистки, пилинги и микронидлинг. Больше всего отзывов в студии – семнадцать, и все на 5,0.</p>
+        <blockquote class="quote">
+          <p>«Прошла уже 10 сеансов – это лучшее вложение в комфорт за последний год»</p>
+          <cite>Екатерина, 4 декабря 2026, комплекс эпиляции</cite>
+        </blockquote>
+        <p class="team">В команде ещё три мастера: Ксения – ногтевой сервис, Ксения Ларионова – массаж и эстетика тела, Мария – брови и ресницы.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== отзывы ===================== -->
+  <section class="reviews" id="otzyvy">
+    <div class="wm" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="reviews__head">
+        <div>
+          <span class="mark" aria-hidden="true"></span>
+          <h2 class="display h2">Что пишут на Дикиди</h2>
+        </div>
+        <div class="rating">
+          <span class="rating__num">5,0</span>
+          <span class="stars" style="--r:5" role="img" aria-label="Оценка 5 из 5"></span>
+          <span class="rating__meta">28 отзывов · <a href="https://dikidi.ru/2208519" target="_blank" rel="noopener">читать все</a></span>
+        </div>
+      </div>
+      <div class="reviews__list">
+        <article class="rev rev--big">
+          <p>Хожу к косметологу Анастасии. Прошла уже 10 сеансов – это лучшее вложение в комфорт за последний год. Раньше тратила кучу времени на уход и всё равно сталкивалась с колючками на второй день. Сейчас на обработанных зонах волос почти нет, кожа спокойная и гладкая. Отдельный плюс: в кабинете чисто, всё быстро, без спешки и навязывания лишнего.</p>
+          <footer><b>Екатерина</b> · 04.12.2026 · эпиляция, мастер Анастасия</footer>
+        </article>
+        <article class="rev">
+          <p>Хочу от всей души поблагодарить Анастасию за прекрасную работу. С первых минут чувствуется профессионализм, внимательное и заботливое отношение к клиенту. Всё прошло комфортно, спокойно и на высшем уровне.</p>
+          <footer><b>Кирилл</b> · 03.12.2026 · комбинированная чистка</footer>
+        </article>
+        <article class="rev">
+          <p>Спасибо мастеру Ксении за профессионализм, заботу и доброжелательность. Довольна результатом, особенно ценна атмосфера. Частичка души вложена в каждый ноготок!</p>
+          <footer><b>Лара</b> · 05.12.2026 · маникюр с гель-лаком</footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== запись ===================== -->
+  <section class="final" id="zapis">
+    <div class="wm wm--dark" aria-hidden="true"></div>
+    <div class="wrap final__grid">
+      <div>
+        <span class="mark" aria-hidden="true"></span>
+        <h2 class="display">Запись открыта</h2>
+        <p class="lead">Онлайн-запись на Дикиди показывает свободное время каждого мастера на этой неделе. Если удобнее голосом – позвоните, подберём окно вместе.</p>
+        <div class="final__acts">
+          <a class="btn btn--light" href="https://dikidi.ru/2208519" target="_blank" rel="noopener">Записаться</a>
+          <a class="btn btn--outline" href="tel:+79264099909">Позвонить</a>
+        </div>
+        <p class="final__note">Мы здесь же, в Некрасовке – заходите по дороге домой</p>
+      </div>
+      <div class="final__info">
+        <a class="final__tel" href="tel:+79264099909">+7 (926) 409-99-09</a>
+        <p><b>Москва, Некрасовка</b><br>ул. Лавриненко, 11/1</p>
+        <p>Ежедневно 10:00–22:00, по записи</p>
+        <p><a href="https://t.me/Matreshki_Nekrasovka" target="_blank" rel="noopener">Телеграм-канал студии</a></p>
+        <p><a href="https://dikidi.ru/2208519" target="_blank" rel="noopener">Карточка студии и все отзывы на Дикиди</a></p>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="foot">
+        <span>Матрёшки · Москва, Некрасовка</span>
+        <span>Лазерная эпиляция, косметология, маникюр, педикюр, массаж, брови и ресницы</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog class="zoom" id="zoom" aria-label="Фотография студии">
+  <button class="zoom__x" type="button" aria-label="Закрыть">×</button>
+  <img alt="">
+</dialog>
+
+<script>
+  // тень шапки после прокрутки
+  const bar = document.getElementById('bar');
+  const onScroll = () => bar.classList.toggle('is-scrolled', window.scrollY > 8);
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // лайтбокс на нативном dialog
+  const dlg = document.getElementById('zoom');
+  const dlgImg = dlg.querySelector('img');
+  document.querySelectorAll('[data-full]').forEach(el => {
+    el.addEventListener('click', () => {
+      dlgImg.src = el.dataset.full;
+      dlgImg.alt = el.dataset.cap || '';
+      dlg.showModal();
+    });
+  });
+  dlg.addEventListener('click', e => { if (e.target !== dlgImg) dlg.close(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && dlg.open) dlg.close(); });
+
+  // открыт всегда один раздел прайса
+  const items = [...document.querySelectorAll('.svc')];
+  items.forEach(d => d.addEventListener('toggle', () => {
+    if (d.open) items.forEach(o => { if (o !== d) o.open = false; });
+  }));
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "Студия красоты «Матрёшки»",
+  "image": "assets/og.jpg",
+  "description": "Лазерная эпиляция, косметология, маникюр, педикюр, массаж, брови и ресницы. Цены как в прайсе, онлайн-запись на ближайшие дни.",
+  "telephone": "+7 926 409-99-09",
+  "priceRange": "500–7500 ₽",
+  "currenciesAccepted": "RUB",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ул. Лавриненко, 11/1",
+    "addressLocality": "Москва",
+    "addressRegion": "Москва",
+    "postalCode": "111674",
+    "addressCountry": "RU"
+  },
+  "areaServed": "Некрасовка",
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "10:00",
+    "closes": "22:00"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "28",
+    "bestRating": "5"
+  },
+  "sameAs": ["https://dikidi.ru/2208519", "https://t.me/Matreshki_Nekrasovka"]
+}
+</script>
+</body>
+</html>
